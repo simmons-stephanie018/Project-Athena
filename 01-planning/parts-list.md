@@ -3,26 +3,26 @@
 
 This document tracks hardware selection, procurement, delivery, installation, configuration, and testing throughout the Project Athena custom cybersecurity workstation build.
 
-**Last Updated:** December 5, 2026
+**Last Updated:** December 27, 2026
 
 ## Purchased Core Components
 
 | Component | Manufacturer/Model | Status | Order Date | Selection Notes |
 |---|---|---|---|---|
-| Case | Lian Li O11 Vision Compact - Black | Received | 09-04-2026 | Tempered-glass ATX mid-tower chassis |
-| CPU Cooler | Thermalright Phantom Spirit 120 SE ARGB | Received | 09-04-2026 | Dual-tower air cooler with 7 heat pipes and ARGB |
-| Power Supply | Corsair RM850e 850W | Received | 09-04-2026 | ATX 3.1 compatible, fully modular, Cybenetics Gold |
-| Motherboard | MSI MAG B850 TOMAHAWK MAX WIFI | Received | 09-11-2026 | AM5 platform, DDR5 support, connectivity, and expansion |
-| CPU | AMD Ryzen 9 9900X | Received | 10-11-2026 | 12 cores and 24 threads for virtualization and multitasking |
-| Storage | Predator GM7000 2TB NVMe SSD | Received | 10-11-2026 | PCIe Gen4 x4 with DRAM cache |
-| Memory (RAM) | G.SKILL Trident Z5 RGB 64GB (2 x 32GB) DDR5-6000 CL36 | Received | 11-26-2026 | Capacity for multiple simultaneous virtual machines |
-| GPU | PNY NVIDIA GeForce RTX 5060 Ti EPIC-X RGB OC 16GB GDDR7 Triple Fan | Ordered | 12-05-2026 | Graphics acceleration, AI workloads, and future technical projects |
+| Case | Lian Li O11 Vision Compact - Black | Installed | 09-04-2026 | Tempered-glass ATX mid-tower chassis |
+| CPU Cooler | Thermalright Phantom Spirit 120 SE ARGB | Installed | 09-04-2026 | Dual-tower air cooler with 7 heat pipes and ARGB |
+| Power Supply | Corsair RM850e 850W | Installed | 09-04-2026 | ATX 3.1 compatible, fully modular, Cybenetics Gold |
+| Motherboard | MSI MAG B850 TOMAHAWK MAX WIFI | Installed | 09-11-2026 | AM5 platform, DDR5 support, connectivity, and expansion |
+| CPU | AMD Ryzen 9 9900X | Installed | 10-11-2026 | 12 cores and 24 threads for virtualization and multitasking |
+| Storage | Predator GM7000 2TB NVMe SSD | Installed | 10-11-2026 | PCIe Gen4 x4 with DRAM cache |
+| Memory (RAM) | G.SKILL Trident Z5 RGB 64GB (2 x 32GB) DDR5-6000 CL36 | Installed | 11-26-2026 | Capacity for multiple simultaneous virtual machines |
+| GPU | PNY NVIDIA GeForce RTX 5060 Ti EPIC-X RGB OC 16GB GDDR7 Dual Fan | Installed | 12-05-2026 | Graphics acceleration, AI workloads, and future technical projects |
 
 ## Additional Hardware and Workstation Expansion
 
 | Component | Status | Selection Considerations |
 |---|---|---|
-| Thin Client | Researching | Remote desktop connectivity, independent user environment, network connectivity, and display support |
+| Project Hermes - Dell OptiPlex 7060 Micro | Installed and Operational | Independent Windows workstation replacing the orginal thin client configuration. Provides separate computing resources, user environment, and wireless network connectivity. |
 
 ## Hardware Purchase Costs
 
@@ -32,50 +32,61 @@ This document tracks hardware selection, procurement, delivery, installation, co
 | CPU Cooler | Newegg | $56.90 | $60.74 |
 | Power Supply | Newegg | $119.00 | $128.82 |
 | Motherboard | MSI | $188.99 | $204.11 |
-| CPU | Amazon | Pending verification | $392.79 |
-| Storage | Amazon | Pending verification | $352.26 |
+| CPU | Amazon | $328.00 | $350.14 |
+| Storage | Amazon | $329.99 | $352.26 |
 | Memory (RAM) | Newegg | $989.99 | $1,071.66 |
 | GPU | Best Buy | $849.99 | $907.36 |
-| Thin Client | TBD | TBD | TBD |
+| Project Hermes | eBay | $219.99 | $234.84 |
 
 
-**Total Core Hardware Expenditure: $3,253.04**
+**Total Athena Core Hardware Expenditure:** $3,210.39
+
+**Total Hermes Hardware Expenditure:** $234.84
+
+**Combined Workstation Hardware Expenditure:** $3,445.23
 
 
 
-*Total includes applicable sales taxes for all eight core components. Case and power supply taxes were allocated proportionally from their combined Newegg receipt. Future thin client purchases and additional accessories are excluded.*
+
+*Totals reflect documented hardware purchase costs for Project Athena and Project Hermes. Case and power supply taxes were allocated proportionally from their combined Newegg receipt. CPU sales tax was estimated proportionally from a multi-item Amazon order, excluding unrelated merchandise. Additional accessories are excluded.*
 
 
-## Planned Dual-User Workstation Configuration
+## Independent Dual-Workstation Configuration
 
-Project Athena is intended to support two independent user workstations through a centralized computing environment.
+The original centralized computing architecture was revised to implement two independent workstations, Project Athena and Project Hermes. Each system operates with dedicated hardware, its own operating system, and independent user resources while sharing the home wireless network.
 
-### Primary Workstation
+### Primary Workstation - Project Athena    
 
-- Cybersecurity labs
+- Cybersecurity labs and Security+ prepartation
 - Virtual machine management
 - Technical research and documentation
 - AI workloads
 - System administration
+- Software Development and version control
+- Hardware monitoring and performance testing
 
-### Secondary Workstation - Thin Client
+### Secondary Workstation - Project Hermes
 
 - Independent Windows user environment
-- Remote desktop connectivity
-- Dedicated monitor, keyboard, and mouse
-- Business applications and productivity
-- User account separation and access controls
+- Intel Core i5-8500T processor
+- 16GB RAM and 256GB NVMe SSD
+- Dedicated display, keyboard, and mouse
+- Wireless network connectivity
+- Personal email and web browsing
+- Separate computing resources and user accounts
+- No company email or business data stored on the system
 
 ### Configuration Objectives
 
-- Support simultaneous independent user sessions
-- Configure network connectivity
+- Maintain independent workstation functionality
+- Configure secure wireless network connectivity
 - Implement authentication and least privilege
-- Establish user isolation
-- Allocate computing resources appropriately
-- Verify operating system and licensing requirements
-- Test remote connectivity and system performance
+- Maintain separate user environments
+- Reduce dependency on a centralized host
+- Verify operating system activation and licensing
+- Validate hardware functionality and system performance
 - Document configuration and troubleshooting procedures
+- Evaluate network segmentation for cybersecurity labs
 
 ## Project Milestones
 
@@ -84,39 +95,48 @@ Project Athena is intended to support two independent user workstations through 
 - [x] Research hardware requirements
 - [x] Select all eight core components
 - [x] Complete core hardware purchases
-- [ ] Receive all core hardware components
-- [ ] Research and select thin client
-- [ ] Purchase and receive thin client
+- [x] Receive all core hardware components
+- [x] Evaluate thin client and independent workstation options
+- [x] Purchase and receive Project Hermes
 
 ### Assembly and System Configuration
 
-- [ ] Prepare ESD-safe workspace
-- [ ] Complete pre-assembly hardware inspection
-- [ ] Assemble workstation
-- [ ] Complete initial POST
-- [ ] Configure BIOS/UEFI
-- [ ] Install operating system and drivers
-- [ ] Perform stability and performance testing
+- [x] Prepare ESD-safe workspace
+- [x] Complete pre-assembly hardware inspection
+- [x] Assemble workstation
+- [x] Complete initial POST
+- [x] Configure BIOS/UEFI
+- [x] Install operating system and drivers
+- [x] Establish wireless network connectivity
+- [x] Verify core hardware recognition
+- [x] Install GitHub Desktop, Git, and Visual Studio Code
+- [x] Verify Git and VS Code integration
+- [ ] Perform comprehensive stability and performance testing
 
 ### Virtualization and Cybersecurity
 
-- [ ] Configure virtualization environment
+- [ ] Configure and validate virtualization environment
 - [ ] Configure virtual machine networking
 - [ ] Develop cybersecurity lab environment
-- [ ] Configure thin client workstation
-- [ ] Establish independent user environments
-- [ ] Verify simultaneous workstation operation
+- [x] Configure Project Hermes as an independent workstation
+- [x] Establish independent user environments
+- [x] Verify simultaneous workstation operation
 - [ ] Test user isolation and access controls
-
+- [ ] Evaluate network segmentation
+- [ ] Conduct hands-on cybersecurity labs
 ## Current Project Status
 
-**Awaiting Final Core Component Delivery and Assembly**
+**Operational - Hardware Assembly and Initial System Configuration Complete**
 
-All eight core hardware components have been purchased. Seven components have been received, with the graphics card expected to arrive on December 7, 2026.
+All eight core hardware components have been received and installed. Project Athena has successfully completed initial POST, BIOS/UEFI configuration, Windows 11 installation, driver installation, and wireless network configuration.
 
-Thin client research and selection remain in progress.
+Core hardware recognition has been verified using system monitoring tools.
 
-The next phase will focus on hardware inspection, ESD-safe workspace preparation, physical assembly, initial system testing, and BIOS/UEFI configuration.
+Project Hermes has been deployed as an independent secondary workstation, replacing the original thin client architecture.
+
+GitHub Desktop, Git, and Visual Studio Code have been installed and configured to support technical documentation and version control.
+
+The next phase will focus on comprehensive hardware performance testing, virtualization, network configuration, cybersecurity lab development, and security validation.
 
 ## Status Key
 
@@ -124,8 +144,9 @@ The next phase will focus on hardware inspection, ESD-safe workspace preparation
 - **Selected** - Component chosen but not yet ordered.
 - **Ordered** - Purchase completed; awaiting delivery.
 - **Received** - Component physically received.
-- **Installed** - Component installed in Project Athena.
-- **Tested** - Installation verified and component tested.
+- **Installed** - Component physically installed in its designated system.
+- **Tested** - Installation verified and component functionality tested.
+- **Installed and Operational** - Workstation assembled or deployed, configured, and functioning independently.
 
 ---
 
